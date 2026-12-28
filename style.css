@@ -1,0 +1,70 @@
+body {
+  background-color: #F8FAFC;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  margin: 0;
+  padding: 40px 16px;
+}
+
+h1 {
+  color: #7C3AED;
+  text-align: center;
+  margin-top: 0;
+}
+
+p {
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.profile-card {
+  background-color: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: 12px;
+  padding: 24px;
+  max-width: 348px;
+  margin: 32px auto 0;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.06);
+  text-align: center;
+}
+
+.profile-card .avatar {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 12px;
+}
+
+.profile-card h2 {
+  font-size: 24px;
+  color: #12294F;
+  margin: 0 0 6px;
+}
+
+.profile-card .class-tag {
+  font-size: 14px;
+  color: #64748B;
+  margin: 0 0 18px;
+}
+
+.profile-card button {
+  background-color: #7C3AED;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 20px;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  width: 100%;
+  transition: background-color 0.2s ease;
+}
+
+.profile-card button:hover {
+  background-color: #6D28D9;
+}
